@@ -14,7 +14,7 @@ requires-python = ">=3.8"
 license = { text = "ISC" }
 keywords = ["prometheus", "instrumentation", "fastapi", "exporter", "metrics"]
 dependencies = [
-    "starlette (>=0.30.0,<1.0.0)",
+    "starlette (>=0.30.0)",
     "prometheus-client (>=0.8.0,<1.0.0)"
 ]
 
